@@ -7,7 +7,7 @@
 * Most common library: LIBSVM, which 
       * uses sparse vector format (omits inputs with 0 value)
 * Kernel functions Types:
-** Linear
+* * Linear
  * Gaussian
  * RBF
  * Polynomial
