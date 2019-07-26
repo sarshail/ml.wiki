@@ -4,7 +4,8 @@
 * Binary linear classifier, non-probabilistic 
 * can efficiently perform a non-linear classification using the kernel trick: implicitly mapping their inputs into high-dimensional feature spaces.
 * Class Labels are **numeric** (+1 for positive class, -1 for negative class)
-* hyper-parameter c
+* hyper-parameters: soft margin c, kernel parameter gamma
+* It's non-parametric (infinite parameters)
 * Loss function: Hinge Loss
 * Support vectors: 
   * datapoints/samples on the edge of the classifier boundary. they are most difficult to classify
@@ -32,6 +33,7 @@
 * Works well with higher dimensional data (lots of features)
 * Good for text classification using Linear Kernel: high accuracy with theoretical guarantees, works well with a large number of features/high dimension
 * Linear Kernel is good enough for Text classification since most such data is linearly separable. Other kernels give similar results but are more complex. Preferred because simpler and faster)
+* Liblinear implements linear svm using cordinate descent
 
 [Nesta CMS](http://effectif.com/nesta "Nesta is a superb CMS")
 
