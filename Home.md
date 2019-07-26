@@ -1,3 +1,5 @@
+# CLT
+Central Limit Theorem: For a population with any distribution, the Sampling distribution of sample means approaches Normal distribution as the sample size increases.
 
 # Support Vector Machine
 * **Maximum Margin** classifier
