@@ -8,6 +8,9 @@
   * datapoints/samples on the edge of the classifier boundary. they are most difficult to classify
   * only very small number of training samples can fully specify the decision function 
   * changing/removing support vector changes the boundaries
+    * tets
+* "maximization will depend only on the dot product of pairs of support vector". So whether a new sample will be on the right or left of the road (decision voundary) depends on the dot product of the support vectors and the unknown sample 
+* Essentially everything related to the SVM depends on the simple dot products of the samples
 * Most common library: LIBSVM, which 
   * uses sparse vector format (omits inputs with 0 value)
 * Kernel functions Types: (hyperparamter gamma)
