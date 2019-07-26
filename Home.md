@@ -4,15 +4,13 @@
 * Binary classifier
 * Class Labels are **numeric** (+1 for positive class, -1 for negative class)
 * hyper-parameter c
+* Support vectors: 
+  * datapoints/samples on the edge of the classifier boundary. they are most difficult to classify
+  * only very small number of training samples can fully specify the decision function 
+  * changing/removing support vector changes the boundaries
 * Most common library: LIBSVM, which 
   * uses sparse vector format (omits inputs with 0 value)
-* Kernel functions Types:
-* Bullet 1
-* Bullet 2
-  * Bullet 2a
-  * Bullet 2b
-* Bullet 3
-* * m
+* Kernel functions Types: (hyperparamter gamma)
   * Linear
   * Gaussian
   * RBF
